@@ -26,3 +26,5 @@
 (2) Logical operators.
 (3) Comparison operators.
 (4) Ternary operators.
+
+# Calculator using JavaScript
