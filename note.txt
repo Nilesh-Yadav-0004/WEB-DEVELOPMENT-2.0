@@ -28,3 +28,4 @@
 (4) Ternary operators.
 
 # Calculator using JavaScript
+-> It is created by using Switch-case.
